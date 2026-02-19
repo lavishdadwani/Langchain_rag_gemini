@@ -1,0 +1,9 @@
+
+# Ignore vector database
+chroma/
+*.db
+
+# Ignore data files
+# data/
+*.pdf
+.env
